@@ -1,3 +1,4 @@
+:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
 /* Layout concept: one café, seven rooms of a single page (home, what's on, brunch, festive, menus, groups, visit), each opened from the header like a separate page; brand tokens come from bbc.css */
 :root{--ok:#2F7D4A;--closed:#9A2A2A;--ink:var(--charcoal);--ink-soft:var(--charcoal)}
 html{background:var(--paper)}

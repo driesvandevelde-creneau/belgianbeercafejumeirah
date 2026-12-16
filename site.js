@@ -1,11 +1,11 @@
-/* 'soon' shows the reopening notice on the home banner; 'open' shows the live Tonight banner (open status and tonight's offers). */
-var SITE_MODE = 'soon';
+/* 'reopen' shows the reopening announcement on the home banner; 'open' shows the live Tonight banner (open status and tonight's offers). */
+var SITE_MODE = 'reopen';
 document.querySelectorAll('[data-mode]').forEach(function (el) { el.hidden = el.getAttribute('data-mode') !== SITE_MODE; });
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  /* ---------- mobile menu: close after choosing a link ---------- */
+  /* burger closes after a tap on a same-page link */
   var burger = $('details.burger');
   $$('.mnav a').forEach(function (a) { a.addEventListener('click', function () { if (burger) burger.open = false; }); });
 
@@ -66,7 +66,9 @@ document.querySelectorAll('[data-mode]').forEach(function (el) { el.hidden = el.
     table: M('festive-table', 2), group: M('festive-group', 1), xmas: M('xmas-brunch', 2), nye: M('nye', 3), events: M('events', 7)
   };
   var CATS = { food: 'Food', drinks: 'Drinks', hh: 'Happy Hour', brunch: 'Brunch', ladies: "Ladies' Night", steak: 'Steak Night', kids: 'Kids menu', table: 'The Festive Table', group: 'Festive group menu', xmas: 'Double Christmas Brunch', nye: "New Year's Eve", events: 'Events & group packages' };
-  var reader = $('#reader'), sel = $('[data-sel]'), cat = 'food', page = 0, opener = null;
+  var reader = $('#reader');
+  if (reader) {
+  var sel = $('[data-sel]'), cat = 'food', page = 0, opener = null;
   function draw() {
     var n = PAGES[cat].length; page = (page + n) % n;
     var img = $('[data-reader-page]'); img.src = PAGES[cat][page]; img.alt = CATS[cat] + ' menu, page ' + (page + 1);
@@ -87,10 +89,12 @@ document.querySelectorAll('[data-mode]').forEach(function (el) { el.hidden = el.
     else if (e.key === 'ArrowLeft') { page--; draw(); }
   });
 
-  /* ---------- group enquiry ---------- */
+  }
+
+  /* ---------- group enquiry (Groups & events page only) ---------- */
   var form = $('#enq'), sent = $('[data-sent]'), err = $('[data-err]');
-  try { var t0 = new Date(); $('#f-date').min = t0.toISOString().slice(0, 10); } catch (e) {}
   if (form) {
+  try { var t0 = new Date(); $('#f-date').min = t0.toISOString().slice(0, 10); } catch (e) {}
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var f = form.elements, miss = [];

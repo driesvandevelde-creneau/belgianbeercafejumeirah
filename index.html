@@ -1,18 +1,19 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Belgian Beer Café &#x27;Souk Madinat Jumeirah&#x27;</title>
+<link rel="canonical" href="https://belgianbeercafejumeirah.com/">
+<!-- SEO:start -->
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6462BZGYJV"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-6462BZGYJV');
+  gtag('config', 'G-6462BZGYJV', {});
 </script>
-<title>Belgian Beer Café &#x27;Souk Madinat Jumeirah&#x27;</title>
-<link rel="canonical" href="https://belgianbeercafejumeirah.com/">
 <meta name="description" content="An authentic experience of a vintage bistro from early 1920s Belgium offering a warm welcome, matched with the best views in Dubai!">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#343339">
@@ -28,11 +29,6 @@
 <meta name="twitter:title" content="Belgian Beer Café &#x27;Souk Madinat Jumeirah&#x27;">
 <meta name="twitter:description" content="An authentic experience of a vintage bistro from early 1920s Belgium offering a warm welcome, matched with the best views in Dubai!">
 <meta name="twitter:image" content="https://belgianbeercafejumeirah.com/img/terrace-night-hero.jpg">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="bbc.css">
-<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -115,13 +111,20 @@
  ]
 }
 </script>
+<!-- SEO:end -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="img/texture-paper.jpg" as="image">
+<link rel="stylesheet" href="bbc.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
 <div class="wrap top__in">
-<a class="top__logo" href="./" aria-label="Belgian Beer Café Madinat Jumeirah, home"><img src="img/logo-mj.svg" alt="Belgian Beer Café Madinat Jumeirah"></a>
+<a class="top__logo" href="index.html" aria-label="Belgian Beer Café Madinat Jumeirah, home"><img src="img/logo-mj.svg" alt="Belgian Beer Café Madinat Jumeirah"></a>
 <nav class="nav" aria-label="Main">
 <a href="whats-on.html">What's on</a>
 <a href="brunch.html">Brunch</a>
@@ -133,7 +136,7 @@
 <a class="btn btn--primary" href="https://www.sevenrooms.com/explore/belgianbeercafemadinat/reservations" target="_blank" rel="noopener">Book a table</a>
 <details class="burger"><summary aria-label="Open menu"><span class="burger__icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="burger__label">Menu</span></summary>
 <nav class="mnav" aria-label="Mobile">
-<a href="./">Home</a>
+<a href="index.html">Home</a>
 <a href="whats-on.html">What's on</a>
 <a href="brunch.html">Brunch</a>
 <a href="festive.html">Festive 2026</a>
@@ -147,7 +150,7 @@
 </header>
 
 <div id="main">
-<main id="home">
+<main id="home" data-view="home">
 
 <section class="hero" aria-labelledby="h-home">
 <img class="hero__img" src="img/terrace-night-hero.jpg" alt="The terrace at night, with the souk and the Burj Al Arab beyond">
@@ -158,12 +161,12 @@
 <p class="subtitle" style="color:var(--paper)">Sip. Share. Savor.</p>
 <div class="orn orn--light" aria-hidden="true"><i></i></div>
 <p class="lead" style="color:var(--paper);text-align:center;max-width:56ch">A vintage bistro from early 1920s Belgium in the heart of the souk, with two terraces looking out over the Burj Al Arab, Atlantis and the waterways.</p>
-<!-- Reopening notice. To go back to the live "Tonight" banner when the café opens: set SITE_MODE to 'open' at the top of the script below. -->
-<div class="tonight tonight--soon" data-mode="soon">
-<span class="tonight__k">Coming soon</span>
-<p class="tonight__offers tonight__msg">We're putting the finishing touches on a refreshed Belgian Beer Café and will be ready to welcome you back through our doors very soon. See you soon!</p>
+<!-- Reopening announcement. To switch to the live "Tonight" banner (open status and tonight's offers): set SITE_MODE to 'open' at the top of the script below. -->
+<div class="tonight tonight--soon" data-mode="reopen">
+<span class="tonight__k">We're open</span>
+<p class="tonight__offers tonight__msg">Our doors are officially open again from 6pm onwards today. Discover the brand-new and refreshed Belgian Beer Café 'Souk Madinat Jumeirah', bringing you the same Belgian charm with an exciting new look.</p>
 </div>
-<div class="tonight" aria-live="polite" data-mode="open" hidden>
+<div class="tonight" aria-live="polite" data-mode="open">
 <span class="tonight__k">Tonight</span>
 <div class="tonight__t">
 <span class="tonight__state" data-status><i></i><span data-status-text>Open daily · 12pm</span></span>
@@ -176,8 +179,8 @@
 </section>
 
 <div class="ticker" aria-hidden="true"><div class="ticker__track">
-<span>Sip. Share. Savor.</span><span class="p">★</span><span>Now booking December</span><span class="p">★</span><span>Double Christmas Brunch</span><span class="p">★</span><span>New Year's Eve over the Burj Al Arab</span><span class="p">★</span><span>Belgian beer in its own glass</span><span class="p">★</span>
-<span>Sip. Share. Savor.</span><span class="p">★</span><span>Now booking December</span><span class="p">★</span><span>Double Christmas Brunch</span><span class="p">★</span><span>New Year's Eve over the Burj Al Arab</span><span class="p">★</span><span>Belgian beer in its own glass</span><span class="p">★</span>
+<span>Sip. Share. Savor.</span><span class="p">★</span><span>Doors open again</span><span class="p">★</span><span>Same Belgian charm, exciting new look</span><span class="p">★</span><span>Double Christmas Brunch</span><span class="p">★</span><span>New Year's Eve over the Burj Al Arab</span><span class="p">★</span>
+<span>Sip. Share. Savor.</span><span class="p">★</span><span>Doors open again</span><span class="p">★</span><span>Same Belgian charm, exciting new look</span><span class="p">★</span><span>Double Christmas Brunch</span><span class="p">★</span><span>New Year's Eve over the Burj Al Arab</span><span class="p">★</span>
 </div></div>
 
 <section class="sec sec--tight" style="padding-bottom:0"><div class="wrap"><div class="polas">
